@@ -1,0 +1,162 @@
+За всё время было проанализировано 18484 уникальных клиентов
+
+
+
+Можем заметить, что Аксессуары - самая популярная категория товаров
+Accessories    36092
+Ball           15205
+Clothing        9101
+а также, аксессураы самая прибильная категория товаров с большим отрывом:
+Accessories    15347758.00
+Ball             358752.20
+Clothing         683729.58
+
+
+
+Всего в продаже 16 видов различных товаров:
+       'Baseball Glove', 'Hardball', 'Softball', 'Baseball Base',
+       'Equipment Bag', 'Batting Tee', 'Net', 'Batting Gloves',
+       'Catcher Gear', 'Belt', 'Baseball Uniform', 'Socks', 'Cap',
+       'Triangular Net Frame', 'Helmet', 'Bat and Bat Bag'
+вот частота их продаж:
+Baseball Glove          17332
+Hardball                 8068
+Bat and Bat Bag          7981
+Softball                 7137
+Helmet                   6440
+Baseball Uniform         3332
+Cap                      2190
+Triangular Net Frame     2121
+Batting Gloves           1430
+Belt                     1019
+Baseball Base             908
+Equipment Bag             733
+Socks                     568
+Catcher Gear              562
+Net                       328
+Batting Tee               249
+
+
+
+В данной таблице мы видим, что самый прибильный регион (profit) у нас Southwest Region с прибылью 3378238.69, самый малоприбильный это Central Region с прибылью - 7313.60
+Central Region         7313.60
+Southeast Region      10199.49
+Northeast Region      11204.49
+Hong Kong, China    1355897.68
+Singapore           1435603.98
+Taiwan, China       1725434.28
+South Korea         2665148.37
+Northwest Region    2723162.54
+Macau, China        3078036.66
+Southwest Region    3378238.69
+
+
+
+Вот топ 10 товаров по количеству продаж:
+Easton-Z5                          4553
+Bat Pack                           3040
+HotDot-AHD12CY                     2565
+Rawlings Gold Glove-11.5           2295
+Rawlings Heart of THE Hide-11.5    2208
+Wilson-A2000-12.5                  1658
+Baseball Cap                       1541
+Bow Net                            1522
+Marucci CAT Composite              1452
+BA-180                             1352
+
+
+
+
+Всего товаров 40 штук:
+'Rawlings Heart of THE Hide-11.5', 'Rawlings Gold Glove-11.5',
+       'Mizuno MVP-12', 'Wilson-A2000-12.5',
+       'Rawlings Pro Preffered-13-FirstBaseMitt',
+       'Mizuno Franchise Series-12.5', 'All-Star Pro CM3100SBT-33.5',
+       'Mizuno Prospect GXC112-21.5',
+       'Rawlings Pro Preferred PROSCM43C-34', 'Adidas EQT-12.75',
+       'Easton Small Batch-11.5', 'BA-180', 'BA-580', 'BA-150',
+       'Rawlings-200', 'Rawlings-USSSA', 'HotDot-AHD12CY', 'Bases',
+       'Rawlings-R500', 'Rawlings Big Hitter Batting Tee', 'Batting Net',
+       'Dudley-SBC', 'Dudley-SB', 'Dudley-Thunder-SY', 'Bat Gloves',
+       "Catcher's Gear", 'Leather Belt', 'Rawlings Long-Sleeve',
+       'Short-Sleeve Classic Jersey', 'Baseball Socks', 'Baseball Cap',
+       'Bow Net', 'Rawlings-deBEER', 'Rawlings-ASA-RIF', 'Rawlings-100',
+       'KANSA-10', 'Easton-Z5', 'Marucci CAT Composite', 'Marucci CAT9',
+       'Bat Pack'
+
+Из них топ 10 самых прибыльных:
+Rawlings Gold Glove-11.5                   2754000.00
+Rawlings Heart of THE Hide-11.5            2647392.00
+Marucci CAT Composite                      1450548.00
+Wilson-A2000-12.5                           661542.00
+Rawlings Pro Preferred PROSCM43C-34         651348.00
+Rawlings Pro Preffered-13-FirstBaseMitt     648788.00
+Marucci CAT9                                490400.00
+Mizuno MVP-12                               350396.00
+Easton-Z5                                   272724.70
+Easton Small Batch-11.5                     211843.00
+
+
+Топ 3 самых дешёвых:
+BA-150                                        6020.00
+Dudley-SBC                                    4256.00
+Rawlings-deBEER                               1322.40
+
+
+
+
+В нашей модели мы подобрали 94 различных частых наборов
+Топ 5 самых частых наборов товаров:
+
+                    (Easton-Z5)
+                        (Bat Pack)
+                  (HotDot-AHD12CY)
+        (Rawlings Gold Glove-11.5)
+(Rawlings Heart of THE Hide-11.5)
+
+Топ 5 товаров, которые берут при покупке другого товара
+(Bat Pack)                               
+(Rawlings Heart of THE Hide-11.5)        
+(Marucci CAT9)                           
+(Marucci CAT Composite)                  
+(Wilson-A2000-12.5)                      
+
+Топ 5 товаров, которые НЕ берут при покупке другого товара:
+(Short-Sleeve Classic Jersey)                                                 
+(Baseball Cap)                                                                
+(Bat Gloves)                                                                  
+(BA-180)                                                                      
+(Bases)                                                                       
+
+
+Топ товаров по lift (покупка товара A => покупка товара B):
+                               product_A                            product_B  \
+  Rawlings Pro Preferred PROSCM43C-34         Mizuno Franchise Series-12.5   
+          Mizuno Franchise Series-12.5  Rawlings Pro Preferred PROSCM43C-34   
+                              Bat Pack                         Marucci CAT9   
+                              KANSA-10                         Marucci CAT9   
+                         Marucci CAT9                             Bat Pack   
+
+Топ товаров по confidence (покупка товара A => покупка товара B):
+                                   product_A                        product_B  \
+                              Marucci CAT9                         Bat Pack   
+                                 Easton-Z5                         Bat Pack   
+                                  Bat Pack                     Marucci CAT9   
+                                  KANSA-10                     Marucci CAT9   
+  Rawlings Pro Preffered-13-FirstBaseMitt  Rawlings Heart of THE Hide-11.5   
+
+
+Топ 5 категорий товаров, которые взаимодействуют:
+(Cap)                  (Baseball Uniform)   
+(Batting Gloves)                (Helmet)          
+(Softball)  (Triangular Net Frame)            
+(Triangular Net Frame)              (Softball)   
+
+
+Топ самых дорогих ассоциаций по прибыли
+
+3,136,171  Rawlings Pro Preffered-13-FirstBaseMitt  Rawlings Heart of THE Hide-11.5   
+2,778,363                              Easton-Z5  Rawlings Heart of THE Hide-11.5    
+2,582,390                            Mizuno MVP-12  Rawlings Heart of THE Hide-11.5   
+2,515,482                                Easton-Z5  Rawlings Heart of THE Hide-11.5   
+2,321,940   Rawlings Pro Preffered-13-FirstBaseMitt  Rawlings Heart of THE Hide-11.5
